@@ -1,3 +1,5 @@
+# Use the file in /config/justpotionrings/config.toml
+
 **showRingTooltip:** by default true
 
 ![config2](https://github.com/user-attachments/assets/2912836f-204e-431f-9751-a6bc4f2b5b83)
