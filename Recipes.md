@@ -12,7 +12,7 @@ Ring of Strength:
 
 Ring of Jump Boost:
 
-![image](https://github.com/user-attachments/assets/098fe906-6d9d-4e63-a258-c02c70f55935)
+![image](https://github.com/user-attachments/assets/c61ef8dc-b6d5-4658-94f2-01a83f5c8ffe)
 
 Ring of Haste:
 
