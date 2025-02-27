@@ -12,7 +12,7 @@ Example (Ring of Speed):
 # 1.20.6 and forward
 Create ring with effect:
 
-* /give [player] justpotionrings:ring[mob:effect="[effect resource location]"]
+* /give [player] justpotionrings:ring[effect="[effect resource location]"]
 
 Example (Ring of Speed) :
 
