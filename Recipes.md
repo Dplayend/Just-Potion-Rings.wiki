@@ -20,6 +20,8 @@
 ![image](https://github.com/user-attachments/assets/a98f4e19-142e-4cd3-9d63-884ca7ef5e7c)
 
 # Ring of Fire Resistance
+NOTE: from 1.15.2 and below, the ring use Obsidian instead of Crying Obsidian.
+
 ![image](https://github.com/user-attachments/assets/8b3fd57c-eabc-4e1b-a12d-0cc805695fe0)
 
 # Ring of Water Breathing
@@ -27,6 +29,3 @@
 
 # Ring of Conduit Power
 ![image](https://github.com/user-attachments/assets/383fdce4-884a-4bf5-96c7-a76b3b88c362)
-
-
-
