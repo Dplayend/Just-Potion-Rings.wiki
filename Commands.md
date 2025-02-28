@@ -16,7 +16,7 @@ Create ring with effect:
 
 Example (Ring of Speed) :
 
-* /give Dplayend justpotionrings:ring[mob:effect="minecraft:speed"]
+* /give Dplayend justpotionrings:ring[effect="minecraft:speed"]
 
-![image](https://github.com/user-attachments/assets/4c1b3409-c62b-402b-b590-470aeef255bc)
+![image](https://github.com/user-attachments/assets/3ed4e929-b09b-4284-b139-eafaa0734c8e)
 
