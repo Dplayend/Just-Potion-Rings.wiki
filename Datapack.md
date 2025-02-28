@@ -30,7 +30,7 @@ The result will be this:
 ![image](https://github.com/user-attachments/assets/fd8645a7-547a-4a24-a936-ec20b36a99d0)
 
 ## 1.20.6 and forward
-To make a ring via datapack you just have to add a `component mob:effect` in the result of the recipe. Like this:
+To make a ring via datapack you just have to add a `component effect` in the result of the recipe. Like this:
 ```json
 {
   "type": "minecraft:crafting_shaped",
@@ -50,7 +50,7 @@ To make a ring via datapack you just have to add a `component mob:effect` in the
   "result": {
     "id": "justpotionrings:ring",
     "components": {
-      "mob:effect" : "minecraft:saturation"
+      "effect" : "minecraft:saturation"
     }
   }
 }
@@ -60,7 +60,7 @@ The result will be this:
 ![image](https://github.com/user-attachments/assets/fd8645a7-547a-4a24-a936-ec20b36a99d0)
 
 ## 1.21.4 and forward
-To make a ring via datapack you just have to add a `component mob:effect` in the result of the recipe. Like this:
+To make a ring via datapack you just have to add a `component effect` in the result of the recipe. Like this:
 ```json
 {
   "type": "minecraft:crafting_shaped",
@@ -76,7 +76,7 @@ To make a ring via datapack you just have to add a `component mob:effect` in the
   "result": {
     "id": "justpotionrings:ring",
     "components": {
-      "mob:effect" : "minecraft:saturation"
+      "effect" : "minecraft:saturation"
     }
   }
 }
