@@ -5,11 +5,16 @@ To get the effect of a ring you must use one of these complementary mods
 
 Fabric: 
  * [Trinkets](https://www.curseforge.com/minecraft/mc-mods/trinkets)
+ * [Accessories](https://www.curseforge.com/minecraft/mc-mods/accessories)
+ * [Curios API - Fabric](https://www.curseforge.com/minecraft/mc-mods/curios)
 
 Forge: 
- * [Curios API](https://www.curseforge.com/minecraft/mc-mods/curios)
+ * [Curios API - Forge](https://www.curseforge.com/minecraft/mc-mods/curios)
+ * [Accessories](https://www.curseforge.com/minecraft/mc-mods/accessories)
+ * [Baubles - Reborn?](https://www.curseforge.com/minecraft/mc-mods/baubles-reborn)
 
-NeoForge: _You can choose the mod that best suits you in this case, with one of the three installed the mod works_
+NeoForge:
+ * [Curios API - NeoForge](https://www.curseforge.com/minecraft/mc-mods/curios)
  * [Accessories](https://www.curseforge.com/minecraft/mc-mods/accessories)
  * [Curios API Continuation](https://www.curseforge.com/minecraft/mc-mods/curios-continuation)
  * [Adorned (Curios)](https://www.curseforge.com/minecraft/mc-mods/adorned)
