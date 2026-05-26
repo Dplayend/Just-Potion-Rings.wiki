@@ -5,6 +5,9 @@ To get the effect of a ring you must use one of these complementary mods
 
 Fabric: 
  * [Trinkets](https://www.curseforge.com/minecraft/mc-mods/trinkets)
+ * [Trinkets Canary](https://modrinth.com/mod/trinkets-canary)
+ * [Trinkets Continued](https://modrinth.com/mod/trinkets-continued)
+ * [Trinkets Updated](https://modrinth.com/mod/trinkets-updated)
  * [Accessories](https://www.curseforge.com/minecraft/mc-mods/accessories)
  * [Curios API - Fabric](https://www.curseforge.com/minecraft/mc-mods/curios)
 
