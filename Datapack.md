@@ -27,7 +27,7 @@ To make a ring via datapack you just have to add a `nbt effect` in the result of
 ```
 The result will be this:
 
-![image](https://github.com/user-attachments/assets/fd8645a7-547a-4a24-a936-ec20b36a99d0)
+<img alt="2026-06-10_15 34 36" src="https://github.com/user-attachments/assets/be16fe7e-1c87-4c6f-a903-02d5ea92f9db" />
 
 ## 1.20.6 and forward
 To make a ring via datapack you just have to add a `component effect` in the result of the recipe. Like this:
@@ -57,7 +57,7 @@ To make a ring via datapack you just have to add a `component effect` in the res
 ```
 The result will be this:
 
-![image](https://github.com/user-attachments/assets/fd8645a7-547a-4a24-a936-ec20b36a99d0)
+<img alt="2026-06-10_15 34 36" src="https://github.com/user-attachments/assets/be16fe7e-1c87-4c6f-a903-02d5ea92f9db" />
 
 ## 1.21.4 and forward
 To make a ring via datapack you just have to add a `component effect` in the result of the recipe. Like this:
@@ -83,4 +83,4 @@ To make a ring via datapack you just have to add a `component effect` in the res
 ```
 The result will be this:
 
-![image](https://github.com/user-attachments/assets/fd8645a7-547a-4a24-a936-ec20b36a99d0)
+<img alt="2026-06-10_15 34 36" src="https://github.com/user-attachments/assets/be16fe7e-1c87-4c6f-a903-02d5ea92f9db" />
