@@ -1,14 +1,14 @@
 # Ring of Night Vision
-Locate: Desert Pyramid (Loot Chance: 20%)
+Locate: Desert Pyramid (Loot Chance: 12.5%)
 
-![372781075-b7e59a12-c4cb-4ef7-901a-d3c392b2be1a](https://github.com/user-attachments/assets/d00192e4-2bb9-4d7d-b76c-c1c66c85f4b6)
+<img alt="image" src="https://github.com/user-attachments/assets/e32db20c-65e4-4c38-a965-706dc163f6c4" />
 
 # Ring of Healt Boost
-Locate: End City (Loot Chance: 20%)
+Locate: End City (Loot Chance: 8.8%)
 
-![372781694-e017bff5-094b-4c78-bcaa-bed3f78aff2f](https://github.com/user-attachments/assets/f00408ae-e831-433a-9c9e-455f8e3eb2ea)
+<img alt="image" src="https://github.com/user-attachments/assets/a2f25912-340f-4a2b-94df-841871b2ebec" />
 
 # Ring of Luck 
 Locate: Woodland Mansion (Loot Chance: 100%)
 
-![372781900-e45fe001-0380-4033-8cb8-695bd2ffc4e3](https://github.com/user-attachments/assets/e9a47fdc-d67c-4415-a543-0ea67ac0e0f8)
+<img alt="image" src="https://github.com/user-attachments/assets/d799112d-79de-44dd-85fc-142d06a0ff8b" />
