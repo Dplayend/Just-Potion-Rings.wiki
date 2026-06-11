@@ -1,31 +1,31 @@
 # Potion Ring
-![image](https://github.com/user-attachments/assets/12ad7285-8efc-4a5e-b0f8-9e9e07bb68b6)
+<img alt="image" src="https://github.com/user-attachments/assets/53fac8fe-7f85-4084-80c6-b3bcd23b072c" />  <img alt="Sin título-1" src="https://github.com/user-attachments/assets/99868518-f6c7-425c-bf41-53d75d70d387" />
 
 # Ring of Speed
-![image](https://github.com/user-attachments/assets/974c4edd-5a6c-47e7-a13b-f57b9789d77f)
+<img alt="image" src="https://github.com/user-attachments/assets/fdef7c91-951a-4f22-958d-8878c97cfd74" /> <img alt="Sin título-1" src="https://github.com/user-attachments/assets/7e34b049-d1bb-46ce-9a1e-d1a37194b747" />
 
 # Ring of Strength
-![image](https://github.com/user-attachments/assets/4a18ae2b-2bb5-4daa-8d7e-8d36ec8063bc)
+<img alt="image" src="https://github.com/user-attachments/assets/2fc02ebb-59e8-4868-bac4-06bcc57ba71a" /> <img alt="Sin título-1" src="https://github.com/user-attachments/assets/217edeeb-7bbb-4c15-9187-e112e2d6d0ce" />
 
 # Ring of Jump Boost
-![image](https://github.com/user-attachments/assets/c61ef8dc-b6d5-4658-94f2-01a83f5c8ffe)
+<img alt="image" src="https://github.com/user-attachments/assets/30aa10cd-22b7-45c1-8beb-32aec561142f" /> <img alt="Sin título-1" src="https://github.com/user-attachments/assets/afa8403a-5604-4ca5-94e7-98718095e276" />
 
 # Ring of Haste
-![image](https://github.com/user-attachments/assets/ed32b9e9-7d8c-4e73-8e63-b54e7cfff03b)
+<img alt="image" src="https://github.com/user-attachments/assets/459ff55e-973a-45e1-acfa-df8d7a94f12c" /> <img alt="Sin título-1" src="https://github.com/user-attachments/assets/0618dd9b-90e6-4b3c-9359-f015b05625f9" />
 
 # Ring of Regeneration
-![image](https://github.com/user-attachments/assets/c72c94d9-b05d-4f07-bfe7-cccc7b1a282e)
+<img alt="image" src="https://github.com/user-attachments/assets/1c92f9a8-4226-4f0e-ad88-66e20d350c4c" /> <img alt="Sin título-1" src="https://github.com/user-attachments/assets/8aa314a0-a8ed-4d27-9ecc-49a78c8816ef" />
 
 # Ring of Resistance
-![image](https://github.com/user-attachments/assets/a98f4e19-142e-4cd3-9d63-884ca7ef5e7c)
+<img alt="image" src="https://github.com/user-attachments/assets/c30fab0c-22a0-49be-b7eb-c63f49bd38bb" /> <img alt="Sin título-1" src="https://github.com/user-attachments/assets/cdd905b1-f4eb-431b-970b-5bc5c04829d5" />
 
 # Ring of Fire Resistance
 NOTE: from 1.15.2 and below, the ring use Obsidian instead of Crying Obsidian.
 
-![image](https://github.com/user-attachments/assets/8b3fd57c-eabc-4e1b-a12d-0cc805695fe0)
+<img alt="image" src="https://github.com/user-attachments/assets/b2ed25b3-5998-400a-a930-5a87ac15cfe6" /> <img alt="Sin título-1" src="https://github.com/user-attachments/assets/5a65427b-467f-40b0-922b-9cb23e9c780f" />
 
 # Ring of Water Breathing
-![image](https://github.com/user-attachments/assets/a0bd2443-54cc-415c-ad26-6a3a30f0ab3f)
+<img alt="image" src="https://github.com/user-attachments/assets/34582aa5-d48f-40e5-9003-17d29083ed2e" /> <img alt="Sin título-1" src="https://github.com/user-attachments/assets/e79484d6-3e24-428e-ac77-4b53c21c2176" />
 
 # Ring of Conduit Power
-![image](https://github.com/user-attachments/assets/383fdce4-884a-4bf5-96c7-a76b3b88c362)
+<img alt="image" src="https://github.com/user-attachments/assets/c3895fab-58ef-4d95-b855-6489eba9c763" /> <img alt="Sin título-1" src="https://github.com/user-attachments/assets/d68e1737-4e44-4969-8b3b-aaf562fe8e42" />
